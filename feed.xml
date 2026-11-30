@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:36:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:06:19 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,45 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>PRENOTAZIONE DI IMPEGNO - SPESE PER CONTENZIOSO</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1834103</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1834103</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">30/11/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">15/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3338</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/3fbfyn57zeu6t2iqczemnolm3znf73ej.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>ASSUNZIONE IMPEGNO DI SPESA IN FAVORE DELL'ASSOCIAZIONE LA VALIGIA DELL'ATTORE PER LA REALIZZAZIONE DELLA RASSEGNA DI SPETTACOLI IN OCCASIONE DELLE FESTIVITÀ NATALIZIE 2026-2027 DENOMINATA “INCANTO DI NATALE”</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1834100</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1834100</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">30/11/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">15/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3337</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/blq2qz4utpk39251o5g4ykkiderjtmdb.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>ACCERTAMENTO IN ENTRATA SUL CAP. 200/4 DEL BILANCIO 2026 DELLA SOMMA DI € 40.038,89 ASSEGNATA DALLA REGIONE LAZIO CON DETERMINAZIONE N. G15700 DEL 10/110/2026, QUALE CONTRIBUTO PER INTERVENTI FINALIZZATI AL DIRITTO ALLO STUDIO ANNO SCOLASTICO 2026/2027;</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1834097</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1834097</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">30/11/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">15/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3336</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/1ywxfwu3v5eal1n6m7uhiley5bfs6htv.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>DETERMINAZIONE DI CONCLUSIONE POSITIVA DELLA CONFERENZA DEI SERVIZI DECISORIA EX ART. 14 COMMA 2, LEGGE N. 241/90 – FORMA SEMPLIFICATA E MODALITA’ ASINCRONA INDETTA A SEGUITO DI ISTANZA ID N. 01180380212-11052026-1116 PROTOCOLLO SUPRO 49217/11-05-2026 ACQUISITA AL PROTOCOLLO DELL’ENTE IL 12/05/2026 AL N. 29806, PRESENTATA DAL SIG. DE NICOLA DANIELE, IN QUALITÀ DI PROCURATORE SPECIALE DELLA SOCIETÀ “IP SERVICES SRL”, DI ISTANZA DI AUTORIZZAZIONE UNICA AMBIENTALE FINALIZZATA ALL’OTTENIMENTO DELL’AUTORIZZAZIONE ALLO SCARICO DI ACQUE REFLUE INDUSTRIALI PROVENIENTI DAL DILAVAMENTO DEL PIAZZALE (DI CUI AL CAPO II DEL TITOLO IV DELLA SEZIONE II DELLA PARTE TERZA ART. 124 DEL D. LGS. 152/2006) CONNESSO AL DISTRIBUTORE CARBURANTI A MARCHIO IP SITO NEL COMUNE DI LADISPOLI IN VIA ODESCALCHI N. 47 SU AREA DISTINTA IN CATASTO AL FG. 72, P.LLA 332, SUB. 503.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1834054</link>
@@ -238,45 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
       <category domain="item-category-subType">AVVISI</category>
       <enclosure url="https://app.box.com/shared/static/tq0yoixjbe5c2n5l5p9lqxfnl18j4fct.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 1]]></description>
-    </item>
-    <item>
-      <title>AVVISO DI DEPOSITO ATTI A LAPUCCI LORENZINA</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1831870</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1831870</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">27/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">05/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3318</category>
-      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
-      <category domain="item-category-subType">AVVISI</category>
-      <enclosure url="https://app.box.com/shared/static/hbbq5slrje6zme1we0q64a73r20vdn0u.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 1]]></description>
-    </item>
-    <item>
-      <title>AVVISO DI DEPOSITO ATTI A MENONI ANGELO</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1831868</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1831868</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">27/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">05/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3317</category>
-      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
-      <category domain="item-category-subType">AVVISI</category>
-      <enclosure url="https://app.box.com/shared/static/u2k2h1u3h3y73sbgox8gfyse7y93jprr.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 1]]></description>
-    </item>
-    <item>
-      <title>AVVISO DI DEPOSITO ATTI A GENOVESE FILIPPO</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1831866</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1831866</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">27/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">05/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3316</category>
-      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
-      <category domain="item-category-subType">AVVISI</category>
-      <enclosure url="https://app.box.com/shared/static/2yr4grb2qwfs9xn5xt7qn7k5znwg6gll.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 1]]></description>
     </item>
   </channel>
