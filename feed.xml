@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:05:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:36:18 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,45 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>LIQUIDAZIONE FATTURA N.1199/2026 EMESSA DALLA COOPERATIVA "CASA COMUNE 2000" QUALE QUOTA PARTE DI CONTRIBUTO A SOSTEGNO DELLE SPESE DI GESTIONE PER L'AFFIDAMENTO DEL SERVIZIO DI ASILO NIDO COMUNALE "SENSORY"</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835126</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1835126</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3352</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/watte0ser8jt4o3t5btvirefvp4tgt7a.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 4]]></description>
+    </item>
+    <item>
+      <title>RECUPERO FUNZIONALE DEL CASTELLACCIO DI MONTERONI – CUP E64D21000000005 – FINANZIATO DALL’UNIONE EUROPEA – NEXTGENERATION EU A VALERE SU FONDI P.N.R.R. – M5C2INV2.1 RIGENERAZIONE URBANA – ORDINANZA DI LIQUIDAZIONE “AFFIDAMENTO COORDINAMENTO SICUREZZA IN ESECUZIONE DA MAGGIO 2024” – SALDO</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835123</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1835123</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3351</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/gtlw0fogf0ksc12o3jq9k6qe7feu1jwd.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
+    <item>
+      <title>ORDINATIVO DI LIQUIDAZIONE IN FAVORE DELLA SAP SRL QUALE AGGIO SULLA RISCOSSIONE COATTIVA DA VIOLAZIONI AL CDS - FATTURE: 653/01 DEL 17/11/2026 - 654/01 DEL 17/11/2026 - 663/01 DEL 24/11/2026</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835120</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1835120</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3350</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/2id82renyo1lchua5y4r74hgcx1hi5rc.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>AVVISO DI DEPOSITO ATTI A MIGLIAZZA BARBARA</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1834781</link>
@@ -239,45 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/kd8jr1qo11y8wopl9211b0nnhu7cx98z.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>FORNITURA DI PC ALL-IN-ONE, NOTEBOOK, STAMPANTE E MONITOR, CON GARANZIE ED ESTENSIONI DI ASSISTENZA COME DA SCHEDA DI FORNITURA E TRASPORTO. AFFIDAMENTO DIRETTO A EUROME S.R.L. MEDIANTE ORDINE DIRETTO DI ACQUISTO SUL MEPA E IMPEGNO DI SPESA. CIG BDFE3E328C</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1832766</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1832766</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">27/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">12/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3332</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/catvlv1ruklpdoli3bc5x96fyvl56tki.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 6]]></description>
-    </item>
-    <item>
-      <title>RIU 136/2026 - SERVIZIO DI “PIATTAFORMA COREVE” DEI RIFIUTI URBANI EER 15.01.07 – ORDINANZA DI LIQUIDAZIONE MESI DI AGOSTO, SETTEMBRE E OTTOBRE 2026 E DELL’ADEGUAMENTO ISTAT NEL PERIODO GENNAIO - SETTEMBRE 2026</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1832463</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1832463</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">27/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">12/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3331</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/22edmcm25cto033thknosp4wovnjrsv9.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>VARIAZIONI COMPENSATIVE TRA CAPITOLI DI ENTRATA APPARTENENTI ALLA MEDESIMA CATEGORIA E/O TRA CAPITOLI DI SPESA APPARTENENTI ALLO STESSO MACRO-AGGREGATO (ART. 175, COMMA 5-QUATER, LETT. A), D.LGS. N. 267/000)</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1832460</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1832460</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">27/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">12/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3330</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/9ahbrviog6c1m38m1twk7s91tqhtex58.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 4]]></description>
     </item>
   </channel>
 </rss>
