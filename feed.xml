@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:07:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:36:47 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,84 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>LIQUIDAZIONE SERVIZIO DI PULIZIA DEGLI IMMOBILI COMUNALI MESE DI OTTOBRE 2026 - FORMULA SERVIZI</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836274</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1836274</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3374</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/hy19qckjup7bzjvpgc4f24rbhqnfol4i.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
+    <item>
+      <title>(RPS896/26) LIQUIDAZIONE DI SPESA IN ACCONTO IN FAVORE DELLA SOCIETA' SERAFIN SRL - LAVORI E IMPIANTO ELETTRICO PER ALIMENTAZIONE PERGOTENDA E PRESE PER RICARICA DELLE MOTO ELETTRICHE PRESSO IL COMMISSARIATO DI P.S. DI LADISPOLI - CIG B9B84AD740</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836271</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1836271</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3373</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/8tq9dsip966jqeuktaqyaa5u4z8hyp9n.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>AUTORIZZAZIONE ALL'EMISSIONE DI FATTURA ELETTRONICA E LIQUIDAZIONE DI ACCONTO SUL COMPENSO PROFESSIONALE ALL'AVV. SEBASTIANO DE FEUDIS PER INCARICO LEGALE ESTERNO</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836204</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1836204</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3372</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/v6bt6zn6ufg23zm4wz5jqykemfqkviwi.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
+    <item>
+      <title>P.N.R.R, FINANZIATO DALL’UNIONE EUROPEA NEXT GENERATION EU – “M5 C2 INFRASTRUTTURE SOCIALI – LI-NEA 1.3.2 POVERTÀ ESTREMA “STAZIONI DI POSTA” DI REALIZZAZIONE DI STAZIONE DI POSTA – CENTRO SERVIZI IN FABBRICATO ESISTENTE, IMMOBILE SITO IN V. ALDO MORO (C.D. STECCA SERVIZI) E IMMOBILE SITO IN V. ANCONA (EX TELECOM) PIANO TERRA”- APPROVAZIONE C.R.E. E LIQUIDAZIONE FATT N. 17-PA DEL 20/10/2026 EMESSA DALLA SOC. EDIL MANCINI SRL</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836201</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1836201</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3371</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/mhyxi0k8m3tmdsgo13bcg2gp1zz5ndvp.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 4]]></description>
+    </item>
+    <item>
+      <title>(RPS 939/26) OPERE DENOMINATE "REALIZZAZIONE NUOVO PALAZZETTO DELLO SPORT CO-MUNALE "PALA LADISLAO" FINANZIATO NELL'AMBITO DELL'AVVISO SPORT E SALUTE 2025-LINEA DI INTERVENTO B" - AFFIDAMENTO INCARICO PER LA SICUREZZA IN ESECUZIONE ARCH. CHIARA ROSETTO (CIG BDF5FF20E3 - GARA G00421)</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836198</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1836198</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3370</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/wdjkd2msiqglr2g5s8wefdd21u0cxkxs.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>TRASFORMAZIONE DEL DIRITTO DI SUPERFICIE IN DIRITTO DI PIENA PROPRIETA' ED ELIMINAZIONE VINCOLI DERIVANTI DALLA ORIGINARIA CONVENZIONE P.E.E.P. - P.D.Z. CAMPI DI VACCINA (COOP “VALLE DEL SOLE”). ACCOGLIMENTO ISTANZA DEL 20/10/2026 PROTOCOLLO N. 65044 – RICHIEDENTI B.B. E C.A. – E DETERMINAZIONE DEL CORRISPETTIVO.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836195</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1836195</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3369</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/kd9tvehgd6b6zqyyrjsgqgidm5kxddqu.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>SERVIZIO NOTIFICHE DIGITALI MEDIANTE PIATTAFORMA SEND – LIQUIDAZIONE FATTURE PAGOPA SPA</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836148</link>
@@ -200,84 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/tywxesuww68lhdy7l13pnzkna3pw78fs.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>DIVIETO DI SOSTA TEMPORANEO VIA LATINA FRONTE TRATTO COMPRESO TRA I CIVICI 42 E 46 A</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835512</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1835512</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3354</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">ORDINANZE</category>
-      <enclosure url="https://app.box.com/shared/static/dbweixwcn4px20vlmrwmsmsu11x70zs7.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>APPROVAZIONE DEL PROGETTO ESECUTIVO INERENTI IL PROGETTO “INTERVENTO DI MANUTENZIONE STRAORDINARIA DELLE VIABILITÀ E DEI MARCIAPIEDI DEL TERRITORIO DI LADISPOLI” - CUP: E67H26000240005.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835285</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1835285</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3353</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/agdhonr3efl6airq987dmyehmppq03zi.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 1]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE FATTURA N.1199/2026 EMESSA DALLA COOPERATIVA "CASA COMUNE 2000" QUALE QUOTA PARTE DI CONTRIBUTO A SOSTEGNO DELLE SPESE DI GESTIONE PER L'AFFIDAMENTO DEL SERVIZIO DI ASILO NIDO COMUNALE "SENSORY"</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835126</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1835126</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3352</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/watte0ser8jt4o3t5btvirefvp4tgt7a.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 4]]></description>
-    </item>
-    <item>
-      <title>RECUPERO FUNZIONALE DEL CASTELLACCIO DI MONTERONI – CUP E64D21000000005 – FINANZIATO DALL’UNIONE EUROPEA – NEXTGENERATION EU A VALERE SU FONDI P.N.R.R. – M5C2INV2.1 RIGENERAZIONE URBANA – ORDINANZA DI LIQUIDAZIONE “AFFIDAMENTO COORDINAMENTO SICUREZZA IN ESECUZIONE DA MAGGIO 2024” – SALDO</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835123</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1835123</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3351</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/gtlw0fogf0ksc12o3jq9k6qe7feu1jwd.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>ORDINATIVO DI LIQUIDAZIONE IN FAVORE DELLA SAP SRL QUALE AGGIO SULLA RISCOSSIONE COATTIVA DA VIOLAZIONI AL CDS - FATTURE: 653/01 DEL 17/11/2026 - 654/01 DEL 17/11/2026 - 663/01 DEL 24/11/2026</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835120</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1835120</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3350</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/2id82renyo1lchua5y4r74hgcx1hi5rc.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>AVVISO DI DEPOSITO ATTI A MIGLIAZZA BARBARA</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1834781</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1834781</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">09/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3349</category>
-      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
-      <category domain="item-category-subType">AVVISI</category>
-      <enclosure url="https://app.box.com/shared/static/epunqu4tfhws1igpzdhlgfinz5vezerw.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 1]]></description>
     </item>
   </channel>
 </rss>
