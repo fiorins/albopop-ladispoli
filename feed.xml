@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:35:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:35:58 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>DIVIETO DI SOSTA TEMPORANEO VIA LATINA FRONTE TRATTO COMPRESO TRA I CIVICI 42 E 46 A</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835512</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1835512</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3354</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">ORDINANZE</category>
+      <enclosure url="https://app.box.com/shared/static/dbweixwcn4px20vlmrwmsmsu11x70zs7.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>APPROVAZIONE DEL PROGETTO ESECUTIVO INERENTI IL PROGETTO “INTERVENTO DI MANUTENZIONE STRAORDINARIA DELLE VIABILITÀ E DEI MARCIAPIEDI DEL TERRITORIO DI LADISPOLI” - CUP: E67H26000240005.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835285</link>
@@ -265,19 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/n8n2dgs2smya7pq11lrzdywg2em96n57.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>PRELEVAMENTO DAL FONDO DI RISERVA, AI SENSI DELL'ARTICOLO 166 DEL T.U.E.L. (D.LGS. N. 267/2000), PER VISITE MEDICHE CANDIDATI RISULTATI IDONEI AL CONCORSO PER AGENTI DI POLIZIA LOCALE</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1832886</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1832886</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">27/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">12/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3334</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
-      <enclosure url="https://app.box.com/shared/static/8v5spdbxscafybfe6u3p9hgnq2ce15p7.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 4]]></description>
     </item>
   </channel>
 </rss>
