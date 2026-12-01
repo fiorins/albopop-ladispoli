@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:36:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:35:47 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>APPROVAZIONE DEL PROGETTO ESECUTIVO INERENTI IL PROGETTO “INTERVENTO DI MANUTENZIONE STRAORDINARIA DELLE VIABILITÀ E DEI MARCIAPIEDI DEL TERRITORIO DI LADISPOLI” - CUP: E67H26000240005.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835285</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1835285</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3353</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/agdhonr3efl6airq987dmyehmppq03zi.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
     <item>
       <title>LIQUIDAZIONE FATTURA N.1199/2026 EMESSA DALLA COOPERATIVA "CASA COMUNE 2000" QUALE QUOTA PARTE DI CONTRIBUTO A SOSTEGNO DELLE SPESE DI GESTIONE PER L'AFFIDAMENTO DEL SERVIZIO DI ASILO NIDO COMUNALE "SENSORY"</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835126</link>
@@ -265,19 +278,6 @@
       <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
       <enclosure url="https://app.box.com/shared/static/8v5spdbxscafybfe6u3p9hgnq2ce15p7.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 4]]></description>
-    </item>
-    <item>
-      <title>VARIAZIONE COMPENSATIVA TRA CAPITOLI DI SPESA APPARTENENTI ALLA STESSA MISSIONE, PROGRAMMA E MACROAGGREGATO, PER TRASFERIMENTO SOMMA NECESSARIA PER RICOVERO IN EMERGENZA DI UN UTENTE IN STRUTTURA</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1832867</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1832867</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">27/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">12/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3333</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/kd8jr1qo11y8wopl9211b0nnhu7cx98z.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
 </rss>
