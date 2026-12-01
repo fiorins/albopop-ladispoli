@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:35:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:05:51 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,32 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>ELENCO DEI PERMESSI DI COSTRUIRE RILASCIATI_ DICEMBRE 2026</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835716</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1835716</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3356</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">PERMESSI A COSTRUIRE</category>
+      <enclosure url="https://app.box.com/shared/static/7h4e85vs8jl2tftgnyzlw1ggcjb7gqzh.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
+    <item>
+      <title>RETTIFICA DELLA DETERMINAZIONE N. 2622 DEL 27/11/2026 RECANTE “FONDO DELLE RISORSE DECENTRATE PER L’ANNO 2026 – RETTIFICA DELLA DETERMINAZIONE N. 2210 DEL 08/10/2026: RIDETERMINAZIONE DELL’ADEGUAMENTO DEL LIMITE DI CUI ALL’ART. 23, COMMA 2, DEL D.LGS. N. 75/2017 E DELLE SOMME INDISPONIBILI</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835646</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1835646</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3355</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/tywxesuww68lhdy7l13pnzkna3pw78fs.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>DIVIETO DI SOSTA TEMPORANEO VIA LATINA FRONTE TRATTO COMPRESO TRA I CIVICI 42 E 46 A</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835512</link>
@@ -252,32 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/blq2qz4utpk39251o5g4ykkiderjtmdb.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>ACCERTAMENTO IN ENTRATA SUL CAP. 200/4 DEL BILANCIO 2026 DELLA SOMMA DI € 40.038,89 ASSEGNATA DALLA REGIONE LAZIO CON DETERMINAZIONE N. G15700 DEL 10/110/2026, QUALE CONTRIBUTO PER INTERVENTI FINALIZZATI AL DIRITTO ALLO STUDIO ANNO SCOLASTICO 2026/2027;</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1834097</link>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1834097</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">30/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3336</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/1ywxfwu3v5eal1n6m7uhiley5bfs6htv.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>DETERMINAZIONE DI CONCLUSIONE POSITIVA DELLA CONFERENZA DEI SERVIZI DECISORIA EX ART. 14 COMMA 2, LEGGE N. 241/90 – FORMA SEMPLIFICATA E MODALITA’ ASINCRONA INDETTA A SEGUITO DI ISTANZA ID N. 01180380212-11052026-1116 PROTOCOLLO SUPRO 49217/11-05-2026 ACQUISITA AL PROTOCOLLO DELL’ENTE IL 12/05/2026 AL N. 29806, PRESENTATA DAL SIG. DE NICOLA DANIELE, IN QUALITÀ DI PROCURATORE SPECIALE DELLA SOCIETÀ “IP SERVICES SRL”, DI ISTANZA DI AUTORIZZAZIONE UNICA AMBIENTALE FINALIZZATA ALL’OTTENIMENTO DELL’AUTORIZZAZIONE ALLO SCARICO DI ACQUE REFLUE INDUSTRIALI PROVENIENTI DAL DILAVAMENTO DEL PIAZZALE (DI CUI AL CAPO II DEL TITOLO IV DELLA SEZIONE II DELLA PARTE TERZA ART. 124 DEL D. LGS. 152/2006) CONNESSO AL DISTRIBUTORE CARBURANTI A MARCHIO IP SITO NEL COMUNE DI LADISPOLI IN VIA ODESCALCHI N. 47 SU AREA DISTINTA IN CATASTO AL FG. 72, P.LLA 332, SUB. 503.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1834054</link>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1834054</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">30/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3335</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/n8n2dgs2smya7pq11lrzdywg2em96n57.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
 </rss>
