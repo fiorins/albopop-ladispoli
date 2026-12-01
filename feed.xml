@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:36:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:35:46 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>LIQUIDAZIONE DEL SAL 3 - FATT. N. 000055-0C0 DEL 25/11/2026 - IN FAVORE DELLA SOC. 2 ELLE PAVIMENTAZIONI SRL. - PER I LAVORI DI MANUTENZIONE ORDINARIA DELLE PAVIMENTAZIONI STRADALI COMUNALI – CIG B9CAADAA33.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836111</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1836111</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3359</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/lvgkaq7gct4ceseznc50gi2fucv4zwlx.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>REALIZZAZIONE DI UN PISTA DI ATLETICA DA 200MT OUTDOOR IN VIALE MEDITERRANEO S.N.C. - CUP E65B25000440004 - DETERMINAZIONE DI CONCLUSIONE POSITIVA DELLA CONFERENZA DI SERVIZI DECISORIA EX ART. 14 BIS, COMMA 2, LEGGE 241/1990 E SS.MM.II. E ART. 13 D.L. N. 76/2020 CONVERTITO IN LEGGE N. 120/2020 E SUCCESSIVA PROROGA DI CUI ALL’ART. 10, COMMA 4 DEL DECRETO LEGGE 14 MARZO 2025 N. 25 – FORMA SEMPLIFICATA IN MODALITÀ ASINCRONA.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1835843</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/yxahocune76uuz7ldiehdwr2in3rfn4a.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>DETERMINAZIONE A CONTRATTARE (ART. 192 TUEL) PER LA FORMALIZZAZIONE DEL CONTRATTO DI PRESTITO CON LA CDP S.P.A. PER INTERVENTO DI MANUTENZIONE STRAORDINARIA DELLE VIABILITA' E DEI MARCIAPIEDI DEL TERRITORIO DI LADISPOLI - CUP E67H26000240005</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1834179</link>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1834179</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">30/11/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3339</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/s5d9ul1l4rxwwr703qy9jerkn495cw70.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
