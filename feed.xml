@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:05:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:35:43 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>RECUPERO FUNZIONALE DEL CASTELLACCIO DI MONTERONI – CUP E64D21000000005 – FINANZIATO DALL’UNIONE EUROPEA – NEXTGENERATION EU A VALERE SU FONDI P.N.R.R. – M5C2INV2.1 RIGENERAZIONE URBANA – ORDINANZA DI LIQUIDAZIONE SALDO AFFIDAMENTO DIREZIONE DEI LAVORI STRUTTURALI; PROGETTAZIONE CONSOLIDAMENTO STRUTTURALE; MODELLAZIONE 3D E VALUTAZIONE DELLA SICUREZZA POST INTERVENTI.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1838457</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1838457</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">03/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3382</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/5cud96vj59xrsepvzzbupgtuiol1mq6p.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>OCCUPAZIONE SUOLO PUBBLICO VIA DEL PORTO PER BONIFICA FOSSO VACCINA</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1838416</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/i8lvljsc8ix55v3844wtrfcbdo20lzl8.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>RIU 124/2026 – SERVIZIO DI CONFERIMENTO DEI RIFIUTI URBANI INDIFFERENZIATI RESIDUI CODICE EER. 20.03.01 - ANNO 2025 – ORDINANZA DI LIQUIDAZIONE FUNZIONI TECNICHE DIPENDENTI ART. 45 D.LGS. 36/2023</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836126</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1836126</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3362</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/m7gknl12s8zc0o91yfpg30rgf7nv0ta7.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
