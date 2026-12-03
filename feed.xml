@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:05:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:05:37 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>OCCUPAZIONE SUOLO PUBBLICO VIA DEL PORTO PER BONIFICA FOSSO VACCINA</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1838416</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1838416</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">03/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3381</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">ORDINANZE</category>
+      <enclosure url="https://app.box.com/shared/static/wevv0tfljin9zkou9al9gr4lmnha21ga.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>REALIZZAZIONE DI UNA PISTA DI ATLETICA DA 200 METRI OUTDOOR, IN VIALE MEDITERRANEO SNC - APPROVAZIONE DEL PROGETTO ESECUTIVO - CUP E65B25000440004.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1837942</link>
@@ -265,19 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/m7gknl12s8zc0o91yfpg30rgf7nv0ta7.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE RIMBORSO SPESE GIORNATA DI FORMAZIONE GRATUITA - “LE NUOVE LINEE GUIDA PER IL RILASCIO DELLE CONCESSIONI DI POSTEGGIO PER L’ESERCIZIO DEL COMMERCIO SULLE AREE PUBBLICHE”</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1836123</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1836123</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">01/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3361</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/0zuagp3g7xa6xca038lcr7sginjojv42.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
 </rss>
