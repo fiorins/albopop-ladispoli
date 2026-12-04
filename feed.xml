@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:37:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:35:45 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>DIVIETO DI SOSTA PER LAVORI DI RIQUALIFICAZIONE PARCHEGGI ADIACENTI ALL'EDIFICIO COMUNALE</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1839829</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1839829</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">04/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">19/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3423</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">ORDINANZE</category>
+      <enclosure url="https://app.box.com/shared/static/dzbpnu6vqh2z9yd4ihk0ge39gp8mfvjh.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>ACCORDO QUADRO PER LA MANUTENZIONE ORDINARIA E STRAORDINARIA DELLE AREE DESTINATE A VERDE PUBBLICO DEL COMUNE DI LADISPOLI - LIQUIDAZIONE DEL SERVIZIO DI MANUTENZIONE ORDINARIA DEL VERDE PUBBLICO SVOLTO NEL MESE DI NOVEMBRE 2026, A CHIUSURA DEL PRIMO CONTRATTIVO APPLICATIVO</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1839672</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
       <enclosure url="https://app.box.com/shared/static/6s2wuok5npkpn7beo4zhcz52wc5sdcmw.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 4]]></description>
-    </item>
-    <item>
-      <title>CONCESSIONE IN COMODATO D'USO/RILASCIO NULLA OSTA ALL'UTILIZZO DEI LOCALI SCOLASTICI DELL 'ISTITUTO COMPRENSIVO "CORRADO MELONE" PER LO SVOLGIMENTO DI CORSI DI LINGUA BULGARA</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1839502</link>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1839502</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">03/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3403</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
-      <enclosure url="https://app.box.com/shared/static/obr27v6xkiwidctayll889jzuhg2wfkj.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 4]]></description>
     </item>
   </channel>
