@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:43:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:39:12 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,32 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>LIQUIDAZIONE FORNITURA CARBURANTE PER LA TRAZIONE DEGLI AUTOMEZZI COMUNALI FATTURA N. 9601595215 DEL 31/11/2026 - IP PLUS SRL</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850844</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1850844</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3554</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/sg61oq28zgu3ravtsx4jrm2t803va4r1.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
+    <item>
+      <title>IMPEGNO DI SPESA PER IL SERVIZIO DI RADIOINFORMAZIONE, TRASCRIZIONE INTEGRALE DELLE SEDUTE CONSILIARI E DIFFUSIONE DI INIZIATIVE DI CARATTERE CULTURALE, SOCIALE E POLITICO-AMMINISTRATIVO - ASS. CULTURALE CENTRO MARE RADIO - II SEMESTRE 2026</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850841</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1850841</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3553</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/sel9bgjotzwt6cdgcc23wqqhb12x8lbd.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>(RPS 975/26) AFFIDAMENTO IN FAVORE DELL'OPERATORE ECONOMICO ROMANA APPALTI 2 SRL DI LADISPOLI PER I LAVORI DI MANUTENZIONE, RIPARAZIONE E IMPERMEABILIZZAZIONE DELLA COPERTURA DEL TEATRO MARCO VANNINI A LADISPOLI (CIG BD6268396A) - LIQUIDAZIONE</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850616</link>
@@ -252,32 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/kjxpyt2fna1izguqdiyi99l97q4fyxvj.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>IMPEGNO DI SPESA PER IMPOSTA DI REGISTRAZIONE SENTENZA N. 6624/2025 CORTE DI APPELLO DI ROMA</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850352</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1850352</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3534</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/n7a70fseqrol2nu7wl1l1ztoybtj0rzy.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>DIVIETO DI SOSTA PIAZZA MARESCOTTI DA VIA ANCONA A VIA FIUME AMBO I LATI IL GIORNO 19.12.26 DALLE 0RE 8,00 ALLE ORE 13,00</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1849752</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1849752</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3533</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">ORDINANZE</category>
-      <enclosure url="https://app.box.com/shared/static/en0qr34lp7jwj5hlvyv86mffh7755f1d.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
 </rss>
