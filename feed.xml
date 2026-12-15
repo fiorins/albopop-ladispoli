@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:39:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:38:47 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>CONVOCAZIONE CONSIGLIO COMUNALE_21.12.2026</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850892</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1850892</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">21/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3555</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/nmy7xvf9zdtb3dtv7b3w7ysaua4zfldk.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
     <item>
       <title>LIQUIDAZIONE FORNITURA CARBURANTE PER LA TRAZIONE DEGLI AUTOMEZZI COMUNALI FATTURA N. 9601595215 DEL 31/11/2026 - IP PLUS SRL</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850844</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/dde5mc4xyiwsa7uulkvrjv7y5wptj1hp.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>(RPS 949/26) FORNITURA E MANUTENZIONE DI N. 5 BAGNI CHIMICI PRESSO L’IMMOBILE “EX SCUOLA BOIETTO” – IMPEGNO DI SPESA PER PROROGA DI MESI 8 (21/08/2026 AL 20/04/2027) SOC. SEBACH SPA – GARA G00431</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850454</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1850454</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3535</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/kjxpyt2fna1izguqdiyi99l97q4fyxvj.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
