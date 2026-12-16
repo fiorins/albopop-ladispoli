@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:10:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:10:00 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,32 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>ORDINATIVO DI LIQUIDAZIONE FATTURA N. 37 DEL 11/12/2026 ALLA SOCIETA’ DRAGSUB S.R.L. C.F./P.IVA 15240581007 PER L’ESECUZIONE DI CAROTAGGI PER CAMPIONAMENTO NEL COMUNE DI LADISPOLI (RM)-CIG: BD7A6426CE</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851832</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1851832</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3572</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/pgccinudrpkn3cnmswajg8462bu3x2mb.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 5]]></description>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE SERVIZIO DI PULIZIA DEGLI IMMOBILI COMUNALI MESE DI NOVEMBRE 2026 - FORMULA SERVIZI</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851829</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1851829</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3571</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/lxkhjd4ngw8antw25ibh0fyezh5mk2wp.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>IMPEGNO IN FAVORE DELL'AGENZIA "ETHERNYA SNC DI TERMINI GIUSEPPE&amp;C - TAFFO", PER ILSERVIZIO DI ONORANZE FUNEBRI IN FAVORE DI UN CITTADINO INDIGENTE.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851606</link>
@@ -252,32 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/sel9bgjotzwt6cdgcc23wqqhb12x8lbd.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>(RPS 975/26) AFFIDAMENTO IN FAVORE DELL'OPERATORE ECONOMICO ROMANA APPALTI 2 SRL DI LADISPOLI PER I LAVORI DI MANUTENZIONE, RIPARAZIONE E IMPERMEABILIZZAZIONE DELLA COPERTURA DEL TEATRO MARCO VANNINI A LADISPOLI (CIG BD6268396A) - LIQUIDAZIONE</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850616</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1850616</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3552</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/ikocgefowxrkdhf5djvovcitkj5t071q.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 4]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE DI SPESA IN FAVORE DI UTENTI CON DISABILITÀ PER IL SERVIZIO DI ASSISTENZA DOMICILIARE (SAISD) E UTENTI ANZIANI PER IL SERVIZIO DI ASSISTENZA DOMICILIARE (SAISA) CON QUIETANZA DIRETTA ALLA COOPERATIVA SOCIALE "LA GOLETTA" SOGGETTO EROGATORE DEL SERVIZIO ISCRITTO AL RUA DEL DISTRETTO 4.2.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850613</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1850613</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3551</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/3ychxptp80jbgivvjx4g0grdtcbvo1aj.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
 </rss>
