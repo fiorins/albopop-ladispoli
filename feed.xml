@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:10:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:39:43 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>LIQUIDAZIONE ACCONTO IN FAVORE DI GPI SP.A. PER IL SERVIZIO DI ELABORAZIONE DI PRATICHE PREVIDENZIALI E PENSIONISTICHE. CIG BCC9887BEE. FATTURA N. SPV26IGPI0008770 DEL 30/11/2026</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851512</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1851512</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3565</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/dpj0f4hpui44velhz8oo4iuyuxqlxnzx.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>ASSUNZIONE IMPEGNO DI SPESA DEL SALARIO ACCESSORIO ANNO 2026</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851430</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/b6kx07up9s1nrvte1cdg2gw0a7dji619.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 4]]></description>
-    </item>
-    <item>
-      <title>SELEZIONE PER LA PROGRESSIONE TRA LE AREE, AI SENSI DELL’ART. 13 COMMA 6 DEL CCNL 16/11/2022 E DALL’ART. 12 C. 1 DEL CCNL 23/02/2026, PER TITOLI, RISERVATA AL PERSONALE DELLA POLIZIA LOCALE DEL COMUNE DI LADISPOLI PER LA COPERTURA DI N. 1 POSTO DI “FUNZIONARIO” – AREA DEI FUNZIONARI E E.Q. (EX CATEGORIA D). APPROVAZIONE DEL VERBALE DELLA COMMISSSIONE ESAMINTRICE E DELLA GRADUATORIA DI MERITO. SCIOGLIMENTO DELLA RISERVA E NOMINA VINCITORE.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850579</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1850579</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3545</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/zafmrf8svsdea6m9jg8t6p9a6uqgp0si.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 4]]></description>
     </item>
   </channel>
