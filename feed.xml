@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:39:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:09:43 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>SERVIZIO DI MANUTENZIONE STRAORDINARIA DELLE ALBERATURE DEL TERRITORIO COMUNALE AFFIDATO ALLA SOC. I TRE PINI CON D.D. 2897/2025 - APPROVAZIONE RENDICONTO E LIQUIDAZIONE DEL SALDO FINALE DEGLI INTERVENTI ESEGUITI NEL 2025</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852737</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1852737</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3594</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/rnl9w9j8m3bvlnw4nna8l55m5l9tzg8m.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>PRESA D'ATTO DEL COLLOCAMENTO IN POSIZIONE DI COMANDO DI UN DIPENDENTE PRESSO LA STRUTTURA COMMISSARIALE PER GLI INSEDIAMENTI ABUSIVI PER COMBATTERE LO SFRUTTAMENTO DEI LAVORATORI IN AGRICOLTURA, AI SENSI DELL'ART. 17, COMMA 14, DELLA LEGGE 15 MAGGIO 1997, N. 127.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852553</link>
@@ -265,19 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/d0ps7xwo9cc3bahewuzll8ybx202y2u5.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>AFFIDAMENTO ATTIVITA' DI ASSISTENZA FISCALE ALLA SOC. TRAINING COMPANY SRL AI SENSI DELL'ART. 50, COMMA 1, LETTERA B) D. LGS. 36/2023. CIG: BE51C2E0F9</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851903</link>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1851903</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3574</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/jp35mgnstaoc3qchuwn6455nal0e1jaq.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
 </rss>
