@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:10:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:40:12 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,45 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>LIQUIDAZIONE FATTURA N. 1142296 DEL 30/11/2026 EMESSA DALLA SOC. MAGGIOLI SPA - CIG BA5C7233D5.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851152</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1851152</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3561</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/u65d2jvlpuec15y9hex3iwwp5h9swjoo.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>RIU 142/2026 – UTENZE IDRICHE COMUNALI – ORDINANZA DI LIQUIDAZIONE CONSUMI IDRICI ALLA DATA DEL 12/11/2026</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851149</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1851149</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3560</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/9mr959mv0h91mfzxucy0i6xp63v7g3x0.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE ANTICIPAZIONE DI SPESA IN FAVORE DELL’ASSOCIAZIONE CULTURALE ROMAMÌ PER L’AFFIDAMENTO DEL SERVIZIO DI INTRATTENIMENTO E ANIMAZIONE DENOMINATO “LA MAGIA DEL NATALE” NEL PERIODO NATALIZIO 2026/2027.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851147</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1851147</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3559</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/rgscn5gnpp539ol0hqb6v5j0nb87pwnr.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>SERVIZIO DI ELABORAZIONE ATTI, PROVVEDIMENTI, AVVISI E COMUNICAZIONI OGGETTO DI NOTIFICA PER IL RELATIVO DEPOSITO SULLA PIATTAFORMA NOTIFICHE DIGITALI E PER LA GESTIONE DEGLI ESITI DELLA NOTIFICA – LIQUIDAZIONE FATTURA MAGGIOLI S.P.A.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851071</link>
@@ -238,45 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/y3wfczgpu6bwowgxt9x3jcm4yxeoi4il.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE PER IL SERVIZIO DI ASSISTENZA EDUCATIVA SCOLASTICA E SOSTEGNO ALLE AUTONOMIE (OEPAC) E SERVIZIO DI ASSISTENZA EDUCATIVA DOMICILIARE IN FAVORE DELLA COOPERATIVA SOCIALE FRASSATI (TO) PER IL SERVIZIO AD UN BAMBINO RESIDENTE NEL COMUNE DI LADISPOLI COLLOCATO TEMPORANEAMENTE C/O UNA FAMIGLIA FUORI COMUNE</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850567</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1850567</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3541</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/xklww8q4lty90vekg0vkvtdexpt07rbt.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>IMPEGNO DI SPESA IN FAVORE DELLA DITTA ANSELMI ELETTROIMPIANTI SRL PER LAVORI E FORNITURA VIDEOSORVEGLIANZA.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850513</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1850513</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3540</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/fuh8c3t8vovmwsl7rfqe4sl6cm0gem09.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>AFFIDAMENTO DEL SERVIZIO PER L'AUTONOMIA E LA COMUNICAZIONE A SOSTEGNO DEGLI ALUNNI DISABILI RESIDENTI NEL COMUNE DI LADISPOLI, FREQUENTANTI LE SCUOLE DELL'INFANZIA, PRIMARIE E SECONDARIE DI PRIMO GRADO, OEPAC (EX AEC) AL RTI CASSIAVASS MANDATARIA – INCREMENTO IMPEGNO E QUANTIFICAZIONE NUMERO DI ORE PREVISTE</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1850510</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1850510</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">15/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">30/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3539</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/9xckj5rxptkzxmpg75y6z3kubcleugjs.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
