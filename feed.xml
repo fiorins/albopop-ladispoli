@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:09:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:40:25 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,58 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>IMPEGNO DI SPESA PER GETTONI DI PRESENZA SPETTANTI AI CONSIGLIERI COMUNALI RELATIVI ALL'ANNO 2027</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1854649</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1854649</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3630</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/zyp2hadx6pvnxaiw70lsvo97vpze7svw.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FORNITURA COMBUSTIBILE PLESSO SCOLASTICO "ILARIA ALPI" SITO IN VIA VARSAVIA E VIA PRAGA - PERIODO: DAL 30/09/2026 AL 27/11/2026</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1854646</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1854646</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3629</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/4m112dkfw9jcoxhid007gqej6m1deb9w.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
+    <item>
+      <title>AFFIDAMENTO DIRETTO TRAMITE ACCORDO QUADRO ALL'AVV. ANTONIO CHIOCCA- SERVIZIO DI CONSULENZA, STUDIO, TRATTAZIONE E PATROCINIO LEGALE DEI CONTENZIOSI DERIVATI DA SANZIONI AL CODICE DELLA STRADA - CIG BCBE1BF5F5. IMPEGNO DI SPESA A SEGUITO DI RENDICONTAZIONE PERIODICA.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1854643</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1854643</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3628</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/gjmtemcvrrsid6ej5g2s70ojbykovant.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>AFFIDAMENTO ALL'OPERATORE ECONOMICO A.G.E.P. HYDROSOFT S.R.L. DEI LAVORI PER LA "REALIZZAZIONE DEL NUOVO PALAZZETTO DELLO SPORT COMUNALE 'PALA LADISLAO' FINANZIATO NELL'AMBITO DELL'AVVISO SPORT E SALUTE 2025 - LINEA DI INTERVENTO B - LADISPOLI (RM)" - CUP: E65B25000190005 – CIG: BD2CC2E802 – LIQUIDAZIONE ACCONTO 20%</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1854640</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1854640</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3627</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/73vig1x57qq5m08hf6bhcayc5wnf8ncd.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>ORDINATIVO DI LIQUIDAZIONE FATTURA N. 41 DEL 16/12/2026 ALLA SOCIETA’ DRAGSUB S.R.L. C.F./P.IVA 15240581007 PER L’ESECUZIONE DI CAROTAGGI PER CAMPIONAMENTO NEL COMUNE DI LADISPOLI (RM)-CIG:B9C71A00A6</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1854349</link>
@@ -226,58 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/gjjmfpjxiehsa121icmtywdemf6lnb87.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>DECISIONE A CONTRARRE MEDIANTE AFFIDAMENTO DIRETTO EX ART. 50, COMMA 1, LETT. B) D.LGS. 36/2023 E CONTESTUALE IMPEGNO DI SPESA IN FAVORE DELLA LIBRERIA MONDADORI (CLAREMA SAS) PER LA FORNITURA DI MATERIALE LIBRARIO PER LA BIBLIOTECA COMUNALE DI LADISPOLI “PEPPINO IMPASTATO” – CIG BE1232CE0A VARIAZIONE COMPENSATIVA DI PEG, ASSUNZIONE IMPEGNO DI SPESA E AFFIDAMENTO.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853827</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1853827</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3610</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/gxlri7l7xc5554qhbl7ya6o3m283wdkl.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>(RPS979/26) AFFIDAMENTO DIRETTO E CONTESTUALE IMPEGNO DI SPESA IN FAVORE DELL'OPERATORE ECONOMICO SOLUZIONI AMBIENTALI DI ALESSANDRO CICILLINI DI LADISPOLI PER LAVORI/SERVIZI/FORNITURE DI MINIMO IMPORTO (MICRO-AFFIDAMENTI AI SENSI DELL'ART. 49 C. 6 E ART. 50 C.1 LETT. A) E B) DLGS 36/2023) NEL TERRITORIO COMUNALE - AFFIDAMENTO N. G00427- CIG BE430AB742</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853824</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1853824</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3609</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/167tm4wbpz8mcvqrjvosx2d9ox3k8719.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE SOMME PREVENTIVAMENTE IMPEGNATE A TITOLO DI RISARCIMENTO DEI DANNI DEL SIG. B.L. – SINISTRO DEL 19/09/2026</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853821</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1853821</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3608</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/15152tsbx1zjqa8q88vbia5i8o4pyuw1.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>OCCUPAZIONE SUOLO PUBBLICO CONDOMINIO VIA NAPOLI 87</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853818</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1853818</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3607</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">ORDINANZE</category>
-      <enclosure url="https://app.box.com/shared/static/n7wqtpkwr559o0qafixmdnirrlo8esz6.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
 </rss>
