@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:09:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:09:37 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,58 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>AVVISO DI DEPOSITO ATTI A EREDI DI ZANCANELLA CELESTINA</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852930</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1852930</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">25/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3598</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/izqzb7og60n73fudbxk18z7gbh78f8rh.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
+    <item>
+      <title>AVVISO DI DEPOSITO ATTI A CALTAGIRONE ALESSANDRO</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852928</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1852928</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">25/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3597</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/zdlgv0hbwh8p2iceubz8nekhfpy85nrv.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
+    <item>
+      <title>AVVISO DI DEPOSITO ATTI A CARIMINI STEFANO</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852926</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1852926</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">25/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3596</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/2uk588achn43oea0u8r9znf2br05jvuy.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
+    <item>
+      <title>AVVISO DI DEPOSITO ATTI A BELPASSO DIEGO</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852924</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1852924</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">25/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3595</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/t4cyrgdesg2uykqfsysknfyf751vuiwm.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
     <item>
       <title>SERVIZIO DI MANUTENZIONE STRAORDINARIA DELLE ALBERATURE DEL TERRITORIO COMUNALE AFFIDATO ALLA SOC. I TRE PINI CON D.D. 2897/2025 - APPROVAZIONE RENDICONTO E LIQUIDAZIONE DEL SALDO FINALE DEGLI INTERVENTI ESEGUITI NEL 2025</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852737</link>
@@ -225,58 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/skq8592kwng1e05cxuylxzgmw3jghkqi.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>IMPEGNO DI SPESA PER IL NOLEGGIO TEMPORANEO DI N. 1 ETILOMETRO SOSTITUTIVO DI QUELLO IN DOTAZIONE. CIG: BE52DC54F6</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852101</link>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1852101</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3578</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/o4caorc6abpma7dapcy1el7ma875utf3.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE DI SPESA IN FAVORE DI UTENTI ANZIANI E CON DISABILITÀ PER IL SERVIZIO DI ASSISTENZA DOMICILIARE (SAISA E SAISD) EFFETTUATO NEL MESE DI NOVEMBRE 2026 CON QUIETANZA DIRETTA ALLA COOPERATIVA SOCIALE "CASA COMUNE 2000" SOGGETTO EROGATORE DEL SERVIZIO ISCRITTO AL RUA DEL DISTRETTO 4.2.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852098</link>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1852098</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3577</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/bwpzrtwdazlh720flnhy014q68dunad5.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE DI SPESA A FAVORE DELLA SOCIETA’ TECNET STUDIO SRL PER LA QUOTA PERCENTUALE IN RAPPORTO ALL'AVANZAMENTO DEI LAVORI, DELL’INCARICO PROFESSIONALE INERENTE LA DIREZIONE LAVORI E IL COORDINAMENTO DELLA SICUREZZA DELL'OPERA "MANUTENZIONE ORDINARIA E STRAORDINARIA DELLE VIABILITÀ COMUNALI DI LADISPOLI - CIG B32EC55D428.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852016</link>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1852016</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3576</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/mcoh72dbiv4vdoz6j5r9w0p56yl6kjr0.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>IMPEGNO DI SPESA AI FINI DEL RISARCIMENTO DANNI IN FAVORE DEL SIG. B. L. – SINISTRO DEL 19/09/2026</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1851966</link>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1851966</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3575</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/d0ps7xwo9cc3bahewuzll8ybx202y2u5.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
