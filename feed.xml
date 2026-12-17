@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:09:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:09:45 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,32 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>AVVISO DI DEPOSITO ATTI N. 2 ATTI NELLA CASA DEL COMUNE LADISPOLI - FONUS SRLS - SMILE SERVICE SOC. COOP</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853472</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1853472</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3600</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/z0nv167lhmhfazss0vm0vg0vvda95yka.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
+    <item>
+      <title>(RPS990/26) AFFIDAMENTO DIRETTO IN FAVORE DELL'OPERATORE ECONOMICO SOLUZIONI AMBIENTALI DI ALESSANDRO CICILLINI PER LAVORI/SERVIZI/FORNITURE DI MINIMO IMPORTO (MICRO-AFFIDAMENTI AI SENSI DELL'ART. 49 C. 6 E ART. 50 C.1 LETT. A) E B) DLVO 36/2023): LAVORI DI REALIZZAZIONE NUOVA CONDOTTA DELL'ACQUA PLESSO SCOLASTICO LIVATINO (CIG BBEE9DCDB5, AFFIDAMENTO G00327) - LIQUIDAZIONE</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853470</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1853470</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3599</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/0gwuvwfkcdmdmiau3ih6fghzh772expp.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 4]]></description>
+    </item>
     <item>
       <title>AVVISO DI DEPOSITO ATTI A EREDI DI ZANCANELLA CELESTINA</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852930</link>
@@ -251,32 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">ORDINANZE</category>
       <enclosure url="https://app.box.com/shared/static/v586y8tjx8x5gp8gh9c2po5dvfytm8hr.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>AFFIDAMENTO DIRETTO FORNITURA E POSA IN OPERA DI NUOVO MOBILIO PER APPARTAMENTI SITI NEL COMUNE DI LADISPOLI IN VIA ALDO MORO A FAVORE DELLA SOCIETÀ MATRIC COSTRUZIONI &amp; APPALTI S.R.L.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852107</link>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1852107</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3580</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/dpy4rysdnh7gz6ig34epken6yb85p4by.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE INCARICO PROFESSIONALE DI DIREZIONE DEI LAVORI ALLA SOCIETA’ DI INGEGNERIA ACALE SRL PER LA REALIZZAZIONE DEL RESTAURO DEL COMPLESSO MONUMENTALE DI TORRE FLAVIA.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1852104</link>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1852104</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">16/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">31/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3579</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/skq8592kwng1e05cxuylxzgmw3jghkqi.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
