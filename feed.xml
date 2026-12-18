@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:40:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:10:11 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,45 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>APPROVAZIONE BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 1 FUNZIONARIO GIURIDICO AMMINISTRATIVO (AVVOCATO) APPARTENENTE ALL’AREA FUNZIONARI ED EQ (EX CAT. D), DA ASSEGNARE ALL’UFFICIO AVVOCATURA DELL’ENTE</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1856004</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1856004</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3655</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/74d1r5a84i8t3kq6cq240015bk4dmqf8.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>ATTRIBUZIONE DIFFERENZIALE STIPENDIALE ANNO 2026. APPROVAZIONE GRADUATORIA DEFINITIVA</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855920</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1855920</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3654</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/45x28ego2jrhswgcx0zgkfjgarxe12nm.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 4]]></description>
+    </item>
+    <item>
+      <title>SERVIZIO ASSOCIATO DI TRASPORTO PUBBLICO LOCALE (TPL) DEI COMUNI DI CERVETERI E LADISPOLI – ATTESTAZIONE SVINCOLO DEI MEZZI</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855917</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1855917</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3653</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/nb2agujcmsnwig4z7w6p2cxmrnxmvrbl.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>ATTIVAZIONE LICENZA OMBRELLO MPLC ITALIA SRL PER LA PROIEZIONE DI OPERE AUDIOVISIVE A CURA DELL’UFFICIO CULTURA DEL COMUNE DI LADISPOLI - ASSUNZIONE IMPEGNO DI SPESA.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855856</link>
@@ -239,45 +278,6 @@
       <category domain="item-category-subType">ORDINANZE</category>
       <enclosure url="https://app.box.com/shared/static/l0znpewlbrh5rpw3twvoof42jhrbe6bq.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE TRATTAMENTO ECONOMICO ACCESSORIO - INCENTIVI FUNZIONI TECNICHE AREA II</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855009</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855009</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3635</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/ql3q0ymk6ds0k0f4qfti54g4zygud4mz.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>RIU 153/2026 – ACCERTAMENTO DI ENTRATA SERVIZIO IDRICO INTEGRATO.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855006</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855006</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3634</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/su91lzc1mswxpanb9ainmtejiwklrr8b.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>APPROVAZIONE RENDICONTO SPESE ECONOMALI RELATIVE AL QUARTO TRIMESTRE 2026 ED EMISSIONE MANDATI</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855003</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855003</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3633</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/184xrg8wbj8ajw3g7otg89r0zqtwpc9b.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
 </rss>
