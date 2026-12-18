@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:09:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:10:33 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,58 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>LIQUIDAZIONE TRATTAMENTO ECONOMICO ACCESSORIO - INCENTIVI FUNZIONI TECNICHE AREA II</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855009</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1855009</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3635</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/ql3q0ymk6ds0k0f4qfti54g4zygud4mz.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>RIU 153/2026 – ACCERTAMENTO DI ENTRATA SERVIZIO IDRICO INTEGRATO.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855006</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1855006</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3634</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/su91lzc1mswxpanb9ainmtejiwklrr8b.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>APPROVAZIONE RENDICONTO SPESE ECONOMALI RELATIVE AL QUARTO TRIMESTRE 2026 ED EMISSIONE MANDATI</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855003</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1855003</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3633</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/184xrg8wbj8ajw3g7otg89r0zqtwpc9b.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE DI SPESA IN FAVORE DELLA SOCIETA’ “PRO MUSIC SRL” PER LA FORNITURA DI ATTREZZATURE AUDIO E VIDEO E RELATIVI ACCESSORI PER LA REALIZZAZIONE DI PICCOLI EVENTI PRESSO IL TEATRO VANNINI DI LADISPOLI.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855000</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1855000</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3632</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/qhxps2x6sltvdyr2hogmaimt37criu80.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>OCCUPAZIONE SUOLO PUBBLICO CONDOMINIO VIA TRAPANI 23</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1854851</link>
@@ -225,58 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
       <enclosure url="https://app.box.com/shared/static/m3ooh8yrig2au8b2d6rxm1nb7iu4e9qx.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 4]]></description>
-    </item>
-    <item>
-      <title>CONCESSIONE DI PATROCINIO ONEROSO E CONTRIBUTO ECONOMICO IN FAVORE DELL'A.S.D. LIONS PER LA REALIZZAZIONE DELL'EVENTO DENOMINATO "ATLETA DELL'ANNO 2026" IN PROGRAMMA IL 20 DICEMBRE 2026, PRESSO IL PALAZZETTO DELLO SPORT “A. SORBO”.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853895</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1853895</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3615</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
-      <enclosure url="https://app.box.com/shared/static/d8i4y1fspknv5cyxooqc78sz4j010750.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 4]]></description>
-    </item>
-    <item>
-      <title>APPROVAZIONE DEL PROGETTO DI FATTIBILITÀ TECNICO-ECONOMICA (PFTE) RELATIVO ALLE OPERE DI URBANIZZAZIONE PRIMARIA NELL'AMBITO DEL PIANO PARTICOLAREGGIATO PER INSEDIAMENTO PRODUTTIVO-COMMERCIALE E RESIDENZIALE IN VIA AURELIA KM 37,700, ASSUNTE A SCOMPUTO AI SENSI DELL'ART. 16 COMMA 2 DEL D.P.R. 380/2001, IN ESECUZIONE DELLA CONVENZIONE URBANISTICA REP. N. 4776 DEL 28.10.2026.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853839</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1853839</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3614</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
-      <enclosure url="https://app.box.com/shared/static/cy63ifa5rfsbxpr7jp9grspv59tve803.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 15]]></description>
-    </item>
-    <item>
-      <title>REALIZZAZIONE SCAVO PER LAVORI DI RIPRISTINO RETE FOGNARIA COMUNALE NELLA ZONA P.I.P. ARTIGIANALE PIANE DI VACCINA NEL COMUNE DI LADISPOLI – AUTORIZZAZIONE AL GESTORE ACEA ATO2 S.P.A.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853836</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1853836</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3613</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
-      <enclosure url="https://app.box.com/shared/static/fsspr4noawa47dxcgbc02o2vud6j3sq7.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>AUTORIZZAZIONE E CONFERIMENTO INCARICO PER RESISTERE INNANZI AL TAR DEL LAZIO CONTRO IL RICORSO NOTIFICATO IN DATA 14/12/2026 – PROT. N. 76379/2026</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853833</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1853833</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3612</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
-      <enclosure url="https://app.box.com/shared/static/8tlg3g9gdm188e0lcirdjeqo76cy9axy.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 4]]></description>
     </item>
   </channel>
