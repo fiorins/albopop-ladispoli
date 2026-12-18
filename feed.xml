@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:10:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:39:41 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>DEROGA TEMPORANEA AI LIMITI DELLE EMISSIONI SONORE DURANTE LO SVOLGIMENTO DELLA MANIFESTAZIONE “CAPODANNO A LADISPOLI 2027”.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855610</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1855610</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3636</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">ORDINANZE</category>
+      <enclosure url="https://app.box.com/shared/static/l0znpewlbrh5rpw3twvoof42jhrbe6bq.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>LIQUIDAZIONE TRATTAMENTO ECONOMICO ACCESSORIO - INCENTIVI FUNZIONI TECNICHE AREA II</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855009</link>
@@ -265,19 +278,6 @@
       <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
       <enclosure url="https://app.box.com/shared/static/4bpy1a7dqxq436kw6xqnrl1rbwc8or7q.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 6]]></description>
-    </item>
-    <item>
-      <title>ANTICIPAZIONE DI TESORERIA ANNO 2027</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1853898</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1853898</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">17/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">01/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3616</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DELIBERE DI GIUNTA</category>
-      <enclosure url="https://app.box.com/shared/static/m3ooh8yrig2au8b2d6rxm1nb7iu4e9qx.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 4]]></description>
     </item>
   </channel>
 </rss>
