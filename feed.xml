@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:39:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:09:46 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>APPROVAZIONE BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 DIRIGENTI TECNICI DI CUI N. 1 POSTO RISERVATO AI SENSI DELL'ART. 28, COMMA 1-BIS, DEL DECRETO-LEGGE 22 GIUGNO 2023, N. 75, CONVERTITO, CON MODIFICAZIONI, DALLA LEGGE 10 AGOSTO 2023, N. 112</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1856357</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1856357</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3657</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/640kszooera480kw84ly0lvq4kfybs82.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>IMPEGNO DI SPESA - CONTRIBUTO ANAC SUI MAV EMESSI - ANNO 2026</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1856212</link>
@@ -265,19 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/r48wliiobsy0ftj4rb8a9wjif9hlfzu8.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>IMPEGNO SOMMA PER COMPARTECIPAZIONE AL PAGAMENTO DELLA RETTA PER L’INSERIMENTO DI UN UTENTE PRESSO LA STRUTTURA SOCIO - ASSISTENZIALE “PROGETTO 96” - PERIODO GENNAIO 2027</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855694</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855694</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3637</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/dnvvnia1wq6nwlbmga4xycmj4ynzb76t.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
     </item>
   </channel>
 </rss>
