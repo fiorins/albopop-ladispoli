@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:39:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:09:35 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,32 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>AVVISO DI DEPOSITO ATTI A CARICO DELLA SIG.RA CENNERAZZO MARILENA</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1857342</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1857342</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">21/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">29/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3666</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/glkypz13spa1hzdg2mo81hkuz6rheav7.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
+    <item>
+      <title>AVVISO DI DEPOSITO ATTI A CARICO DEL SIG. ZINGALE FILIPPO</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1857340</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1857340</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">21/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">22/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3665</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/fzt3w7dueiwe0nitss08imjmm47up4vr.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
     <item>
       <title>AVVISO DI DEPOSITO ATTI A CARICO DEI DESTINATARI IN ELENCO</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1857296</link>
@@ -252,32 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/ka1rlsybkzc8mtcnb7zr73j7z7odbej3.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>(RPS 986/26) LAVORI DI “RIQUALIFICAZIONE PARCHEGGIO COMUNALE SITO IN LADISPOLI, PIAZZA GIOVANNI FALCONE” - APPROVAZIONE CONTABILITÀ AL SECONDO STATO DI AVANZAMENTO DEI LAVORI E LIQUIDAZIONE SECONDO CERTIFICATO DI PAGAMENTO - IMPRESA AFFIDATARIA CME CONSORZIO IMPRENDITORI EDILI SOC. COOP. (CUP E63D25000140006 - CIG BBD86559C2).</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855765</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855765</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3646</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/sgpb62yjftelvtidh381wibg0xbt9fzy.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>(RPS 978/26) LAVORI DI “RIQUALIFICAZIONE PARCHEGGIO COMUNALE SITO IN LADISPOLI, PIAZZA GIOVANNI FALCONE” - APPROVAZIONE CONTABILITÀ AL PRIMO STATO DI AVANZAMENTO DEI LAVORI E LIQUIDAZIONE PRIMO CERTIFICATO DI PAGAMENTO - IMPRESA AFFIDATARIA CME CONSORZIO IMPRENDITORI EDILI SOC. COOP. (CUP: E63D25000140006 - CIG - GARA G00304).</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855718</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855718</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3645</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/abnlpiuva7p7cwu650bejr5v5qaf5gt5.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
 </rss>
