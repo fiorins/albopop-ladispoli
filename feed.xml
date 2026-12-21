@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:09:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:39:38 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,32 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>AVVISO DI DEPOSITO ATTI A CARICO DEI DESTINATARI IN ELENCO</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1857296</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1857296</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">21/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">22/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3664</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/yum8omxevfawp2l6a6xwsn5wmkhxsxl4.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
+    <item>
+      <title>AVVISO DI DEPOSITO ATTI A CARICO EREDI DI MARCIANO LAURA E EREDI DI IIRITI FRANCESCO</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1857294</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1857294</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">21/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">29/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3663</category>
+      <category domain="http://albopop.it/specs#item-category-type">GENERICO</category>
+      <category domain="item-category-subType">AVVISI</category>
+      <enclosure url="https://app.box.com/shared/static/s3q2usg67yoozwra01fnfkd79b4jc5w0.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
     <item>
       <title>RETTIFICA DETERMINA N. 2176 DEL 01.10.2026 AVENTE AD OGGETTO "IMPEGNO E CONTESTUALE LIQUIDAZIONE CONTRIBUTO ISTAT DESTINATO ALL'U.C.C. E AI RILEVATORI – CENSIMENTO PERMANENTE DELLA POPOLAZIONE E DELLE ABITAZIONI EDIZIONE 2025"</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1857180</link>
@@ -251,32 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/abnlpiuva7p7cwu650bejr5v5qaf5gt5.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>IMPEGNO PER INCONTRI FAMILIARI "SPAZIO NEUTRO" - 2026</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855715</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855715</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3644</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/u64emzb0n1r8dwisk9qpkxn5v6v728ra.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE DI SPESA PARZIALE DEL CONTRIBUTO ECONOMICO IN FAVORE DELL'ASSOCIAZIONE “FARE AMBIENTE LABORATORIO VERDE AREA METROPOLITANA DI LADISPOLI” PER ATTIVITÀ DI VOLONTARIATO PRESSO IL PALAZZETTO DELLO SPORT “A.SORBO” NEI MESI DI OTTOBRE E NOVEMBRE 2026.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855712</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855712</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3643</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/o1aekgo4nbj4xyclrkfta5te8tgnkfs9.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
