@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:09:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:39:58 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,32 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>LIQUIDAZIONE INCENTIVI TECNICI DI CUI ALLA DETERMINAZIONE DIRIGENZIALE N. 2213 DEL 21/10/2025</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1858724</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1858724</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">22/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">06/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3670</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/q8p3mhzdy86tplqnxokztsiyk86rzg46.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>IMPEGNO DI SPESA - CONTRIBUTI IN FAVORE DI UTENTI MINORI PER IL "SAISD" - INTERVENTI DI ASSISTENZA DOMICILIARE DISABILI</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1858721</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1858721</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">22/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">06/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3669</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/q16u7713uvm8hdilmeh5t57ep6kaby6d.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>RPS 937/26 - OPERE DI “RIQUALIFICAZIONE LUNGOMARE A LADISPOLI” - RIMODULAZIONE COMPENSATIVA INTERNA ALLE SOMME A DISPOSIZIONE DEL QUADRO ECONOMICO PER COPERTURA IRAP EX ART. 45, C. 3, D.LGS. 36/2023 E CONTESTUALE APPROVAZIONE DELLO STATO DI AVANZAMENTO E LIQUIDAZIONE DEGLI INCENTIVI PER FUNZIONI TECNICHE DI CUI ALLA DETERMINAZIONE DIRIGENZIALE N. 2474/2026 - FASI MATURATE NELL'ANNO 2025 E 2026</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1858676</link>
@@ -251,32 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/kzwiiy7d5yp0ui29oxh0rymo4xibhc9c.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>DETERMINAZIONE COMPENSI ANNUI RELATIVI ALL'ESERCIZIO DELLE INDENNITÀ DI FUNZIONE ATTRIBUITE NELL'ANNO 2026 AREA IV-V</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855850</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855850</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3650</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/mh08vmatof8b7rsi88wnmdohewnvdorc.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>AFFIDAMENTO DIRETTO ALLA SOCIETÀ FRATELLI GIROLAMI S.R.L. DEGLI INTERVENTI DI MANUTENZIONE DELLA PAVIMENTAZIONE STRADALE DI VIA PIZZO DEL PRETE, NEL TRATTO DI ACCESSO AL CIVICO N. 42, FINALIZZATI AL RIPRISTINO DELLE CONDIZIONI DI SICUREZZA E TRANSITABILITÀ DELLA SEDE STRADALE. CONTESTUALE IMPEGNO DI SPESA.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855847</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855847</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3649</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/nvd9vmvix5gzn8lugra5ifhi76qe2816.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
