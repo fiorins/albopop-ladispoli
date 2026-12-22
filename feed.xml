@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:09:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:09:47 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>OPERE DENOMINATE "REALIZZAZIONE NUOVO PALAZZETTO DELLO SPORT COMUNALE 'PALA LADISLAO' FINANZIATO NELL'AMBITO DELL'AVVISO SPORT E SALUTE 2025 - LINEA DI INTERVENTO B" – INCARICO PER LA DIREZIONE DEI LAVORI ARCH. CARLO TERZOLI (CIG BDF347801F – CUP E65B25000190005 – GARA G00420). LIQUIDAZIONE ANTICIPAZIONE DEL 20% EX ART. 125, COMMA 1, D.LGS. 36/2023 – FATTURA N. FATTPA 10_26 DEL 11/12/2026 (PROT. N. 76299 DEL 14/12/2026)</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1859803</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1859803</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">22/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">06/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3677</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/74g1p571ilsfam96sb3nrz1dqsko1159.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>CONGEDO PARENTALE AI SENSI DELL’ART. 32, COMMA 1, DEL D.LGS. N. 151/2001 A FAVORE DI UN DIPENDENTE. DETERMINAZIONI.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1859682</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/wsmick74r1kg6lcn7i1taumsqix0zd1d.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>APPROVAZIONE BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 DIRIGENTI TECNICI DI CUI N. 1 POSTO RISERVATO AI SENSI DELL'ART. 28, COMMA 1-BIS, DEL DECRETO-LEGGE 22 GIUGNO 2023, N. 75, CONVERTITO, CON MODIFICAZIONI, DALLA LEGGE 10 AGOSTO 2023, N. 112</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1856357</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1856357</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3657</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/640kszooera480kw84ly0lvq4kfybs82.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
