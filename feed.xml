@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:09:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:40:03 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,32 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>ORDINANZA CONTINGIBILE E URGENTE PER L’INTERDIZIONE E LA MESSA IN SICUREZZA DEL COMPLESSO IMMOBILIARE SITO IN VIA FLAVIA NN. 111 E 119, A TUTELA DELLA PUBBLICA E PRIVATA INCOLUMITÀ.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1858988</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1858988</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">22/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">06/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3673</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">ORDINANZE</category>
+      <enclosure url="https://app.box.com/shared/static/gtryvqxntsw67trli2rljhoxuz2v1h8b.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
+    <item>
+      <title>APPROVAZIONE DELLA RENDICONTAZIONE DEL CONTRIBUTO CONCESSO DALLA REGIONE LAZIO IN FAVORE DELLA BIBLIOTECA COMUNALE DI LADISPOLI (DETERMINAZIONE DIRIGENZIALE N. G17639 DEL 22/12/2025). LINEA DI INTERVENTO A</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1858986</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1858986</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">22/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">06/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3672</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/lv11pa789kjvr75kvn3it2qv2wqbqaa8.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>OGGETTO: RIU 155/2026 – “SERVIZIO PER IL TRATTAMENTO E RECUPERO DEI RIFIUTI URBANI INDIFFERENZIATI RESIDUI CODICE EER 20.03.01” PRODOTTI DAL COMUNE DI LADISPOLI, CIG: B9F0A0CCFE – PROROGA TECNICA DEL CONTRATTO REP. N. 4767/2026.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1858864</link>
@@ -252,32 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/45x28ego2jrhswgcx0zgkfjgarxe12nm.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 4]]></description>
-    </item>
-    <item>
-      <title>SERVIZIO ASSOCIATO DI TRASPORTO PUBBLICO LOCALE (TPL) DEI COMUNI DI CERVETERI E LADISPOLI – ATTESTAZIONE SVINCOLO DEI MEZZI</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855917</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855917</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3653</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/nb2agujcmsnwig4z7w6p2cxmrnxmvrbl.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 2]]></description>
-    </item>
-    <item>
-      <title>ATTIVAZIONE LICENZA OMBRELLO MPLC ITALIA SRL PER LA PROIEZIONE DI OPERE AUDIOVISIVE A CURA DELL’UFFICIO CULTURA DEL COMUNE DI LADISPOLI - ASSUNZIONE IMPEGNO DI SPESA.</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1855856</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1855856</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3652</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/01wgxomqlmxulskon6zbfizf959gy6lw.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
 </rss>
