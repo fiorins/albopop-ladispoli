@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:39:53 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>RIU 158/2026 – AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. N. 36/2023, DEL SERVIZIO TEMPORANEO (“CONTRATTO PONTE”) DI TRATTAMENTO E RECUPERO DEI RIFIUTI URBANI EER 20.02.01 “RIFIUTI BIODEGRADABILI” (VERDE, SFALCI E POTATURE) PRESSO IMPIANTI AUTORIZZATI – PERIODO DAL 01.01.2027 AL 31.10.2027</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1859872</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1859872</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">22/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">06/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3678</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/ozhqo7vnu983yw80zj7hubqnip9o79vn.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 4]]></description>
+    </item>
     <item>
       <title>OPERE DENOMINATE "REALIZZAZIONE NUOVO PALAZZETTO DELLO SPORT COMUNALE 'PALA LADISLAO' FINANZIATO NELL'AMBITO DELL'AVVISO SPORT E SALUTE 2025 - LINEA DI INTERVENTO B" – INCARICO PER LA DIREZIONE DEI LAVORI ARCH. CARLO TERZOLI (CIG BDF347801F – CUP E65B25000190005 – GARA G00420). LIQUIDAZIONE ANTICIPAZIONE DEL 20% EX ART. 125, COMMA 1, D.LGS. 36/2023 – FATTURA N. FATTPA 10_26 DEL 11/12/2026 (PROT. N. 76299 DEL 14/12/2026)</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1859803</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/41t7ci44ruaq0s6i3rfr150vzacll3h9.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE TRATTAMENTO ECONOMICO ACCESSORIO - INCENTIVI FUNZIONI TECNICHE AREA II</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1856996</link>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1856996</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">21/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">05/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3658</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/wsmick74r1kg6lcn7i1taumsqix0zd1d.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
