@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:09:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:39:52 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>RIU 156/2026 – “SERVIZIO DI TRATTAMENTO E RECUPERO DEI RIFIUTI URBANI DIFFERENZIATI EER 20.01.40 – METALLI” CIG: A039CD962D – PROROGA TECNICA DEL CONTRATTO (SCRITTURA PRIVATA) REP. N. 47/2024.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1859094</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1859094</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">22/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">06/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3675</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/5i8tf0ut2zbywdm9h1z9rakqf6x3hgbx.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>OGGETTO: RIU 157/2026 – “SERVIZIO DI TRATTAMENTO E RECUPERO IN IMPIANTO AUTORIZZATO DEL RIFIUTO URBANO EER 17.01.07” CIG: A02C8CD999 – PROROGA TECNICA DEL CONTRATTO (SCRITTURA PRIVATA) REP. N. 120/2024.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1859041</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/quh761w1cqviv35ko2tgrdbhe4mxldyc.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>APPROVAZIONE BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 1 FUNZIONARIO GIURIDICO AMMINISTRATIVO (AVVOCATO) APPARTENENTE ALL’AREA FUNZIONARI ED EQ (EX CAT. D), DA ASSEGNARE ALL’UFFICIO AVVOCATURA DELL’ENTE</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1856004</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1856004</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">18/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">02/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3655</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/74d1r5a84i8t3kq6cq240015bk4dmqf8.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
