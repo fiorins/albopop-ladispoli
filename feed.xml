@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:10:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:39:42 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>OCCUPAZIONE SUOLO PUBBLICO CONDOMINIO VIA TULIPANI 2/A</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1861882</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1861882</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">23/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">07/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3688</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">ORDINANZE</category>
+      <enclosure url="https://app.box.com/shared/static/lc2ul9dblb2usu878u8mmbrmq3qiyl45.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>DETERMINA A CONTRARRE DI AVVIO PROCEDURA NEGOZIATA SENZA BANDO DI GARA (ART. 50, COMMA 1, LETTERA C, DEL D. LGS. N. 36/2023 E S.M.I) PER L’AFFIDAMENTO DEI LAVORI DELL’OPERA REALIZZAZIONE DI UNA PISTA DI ATLETICA DA 200 METRI OUTDOOR, IN VIALE MEDITERRANEO SNC - CUP: E65B25000440004</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1861691</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/q16u7713uvm8hdilmeh5t57ep6kaby6d.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>RPS 937/26 - OPERE DI “RIQUALIFICAZIONE LUNGOMARE A LADISPOLI” - RIMODULAZIONE COMPENSATIVA INTERNA ALLE SOMME A DISPOSIZIONE DEL QUADRO ECONOMICO PER COPERTURA IRAP EX ART. 45, C. 3, D.LGS. 36/2023 E CONTESTUALE APPROVAZIONE DELLO STATO DI AVANZAMENTO E LIQUIDAZIONE DEGLI INCENTIVI PER FUNZIONI TECNICHE DI CUI ALLA DETERMINAZIONE DIRIGENZIALE N. 2474/2026 - FASI MATURATE NELL'ANNO 2025 E 2026</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1858676</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1858676</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">22/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">06/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3668</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/25s9hthat483ievt3omhyjoae6e7lf2w.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
