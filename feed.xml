@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:42:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:11:29 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,45 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>RECUPERO FUNZIONALE DEL CASTELLACCIO DI MONTERONI – CUP E64D21000000005 – AFFIDAMENTO DIRETTO ED IMPEGNO DI SPESA A FAVORE DELL’IMPRESA CECCARANELLI S.R.L. PER L’ABBATTIMENTO DELLE BARRIERE ARCHITETTONICHE (FORNITURA E POSA IN OPERA PIATTAFORMA ELEVATRICE ELETTRICA) – CAP. 2676/2 – CIG BE846EBBD0</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865646</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1865646</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3704</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/ww002289otrff45wd3p4nrxw1edigpoj.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>AFFIDAMENTO DIRETTO MEDIANTE ODA SUL MEPA DEL SERVIZIO CLOUD DI POSTA ELETTRONICA ISTITUZIONALE E COLLABORATION “ZEXTRAS CARBONIO SAAS ACN” – TRIENNIO 2027-2029 – IMPEGNO DI SPESA</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865595</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1865595</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3703</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/gz39oh7pl726awxzaf22ywm3gi2gadvs.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 15]]></description>
+    </item>
+    <item>
+      <title>(RPS1053/26) AFFIDAMENTO E IMPEGNO DI SPESA PER LAVORI DI MANUTENZIONE BIBLIOTECA PEPPINO IMPASTATO LADISPOLI - DITTA MUNTEANU CONSTANTIN LADISPOLI (CIG BE841B0AD6 - G00457)</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865592</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1865592</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3702</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/u3rwgkp7jknkaqrjqa3ufq5t52y2ec3d.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
     <item>
       <title>(RPS1049/26) AFFIDAMENTO E IMPEGNO DI SPESA PER LAVORI DI SOSTITUZIONE LUCERNARI E PANNELLATURE PENSILINE COPERTURA E ACCESSI PLESSO SCOALSTICO G. RODARI VIA TORINO - DITTA AZ SYSTEM DI LADISPOLI (CIG BE7A560C96 - G00453)</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865556</link>
@@ -238,45 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/t5skit0yh3fdryem06jdpcj2b24hqp7e.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>LIQUIDAZIONE TRATTAMENTO ECONOMICO ACCESSORIO - INCENTIVI FUNZIONI TECNICHE RUP ARCH. MONDA</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1861599</link>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1861599</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">23/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">07/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3684</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/o1v08t7y87lsxm19ogv1gty79v2r3pyo.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>VARIAZIONE COMPENSATIVA TRA CAPITOLI AVENTE LO STESSO MACROAGGREGATO, INCREMENTO IMPEGNO PRECEDENTEMENTE ASSUNTO E CONTESTUALE IMPEGNO DI SPESA A FAVORE DELLA SOC. FASTRENT AFFIDATARIA DEL NOLEGGIO DELLE COPIATRICI DIGITALI PER GLI UFFICI DI QUESTO ENTE,</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1861566</link>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1861566</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">23/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">07/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3683</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/gqmbjc1q63z1vhqfze64orhsbsbeuxms.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>ESTENSIONE DELL’AFFIDAMENTO IN FAVORE DI SOLUZIONI AMBIENTALI PER LAVORI DI SIFONATURA E PULIZIA DELLE CADITOIE NEL TERRITORIO COMUNALE – ART. 120 DEL D.LGS. 36/2023 – IMPEGNO INTEGRATIVO DI SPESA – CIG BBF6AC70A9</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1861563</link>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1861563</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">23/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">07/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3682</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/arumk1h7birzefs7m7a5kmyrtfyewpeo.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
