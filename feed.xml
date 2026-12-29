@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:39:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:09:39 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>PRESA D’ATTO DELLE DIMISSIONI VOLONTARIE DI UN DIPENDENTE DALLA DATA DEL 01/01/2027 (ULTIMO GIORNO DI SERVIZIO 31/12/2026)</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865224</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1865224</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3689</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/t0ooox5b97mxm8j890zt69peuyk1oq1p.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
     <item>
       <title>OCCUPAZIONE SUOLO PUBBLICO CONDOMINIO VIA TULIPANI 2/A</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1861882</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/q8p3mhzdy86tplqnxokztsiyk86rzg46.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>IMPEGNO DI SPESA - CONTRIBUTI IN FAVORE DI UTENTI MINORI PER IL "SAISD" - INTERVENTI DI ASSISTENZA DOMICILIARE DISABILI</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1858721</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1858721</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">22/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">06/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3669</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/q16u7713uvm8hdilmeh5t57ep6kaby6d.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
