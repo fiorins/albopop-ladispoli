@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:40:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:09:41 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023 PER L’AFFIDAMENTO IN REGIME DI CONCESSIONE DEL SERVIZIO DI RISCOSSIONE COATTIVA DELLE SANZIONI AMMINISTRATIVE ELEVATE IN VIOLAZIONE DELLE NORME DEL CODICE DELLA STRADA E DI TUTTE LE ALTRE SANZIONI AMMINISTRATIVE IN GENERE PASSIBILI DI RISCOSSIONE DA PARTE DELLA POLIZIA LOCALE - CIG BD8EFD60CA - DETERMINA SULLE RICHIESTE DI OSCURAMENTO DI PARTI DELLE OFFERTE, EX ART. 36, COMMA 3 D.LGS. 36/23</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1867689</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1867689</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">30/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">14/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3720</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/zp51i6ck29isi8htytn2qsoe6a053ri1.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>PRESA D'ATTO DELLA CESSAZIONE DEL RAPPORTO DI LAVORO PER DECESSO DI UN DIPENDENTE A DECORRERE DAL 26/12/2026 (ULTIMO GIORNO DI SERVIZIO IL 25/12/2026).</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1867589</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/vn0w1dkaut0ffr3bqiftf1lw2gsc40zl.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>(RPS1048/26) AFFIDAMENTO E IMPEGNO DI SPESA PER LAVORI DI MANUTENZIONE IMPERMEABILIZZAZIONE PLESSO SCOALSTICO G. RODARI VIA TORINO - DITTA MUNTEANU CONSTANTIN LADISPOLI (CIG BE73F2B1 - G00452)</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865550</link>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1865550</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3699</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/pkc61x21pvj9qlrz8f05hjimu9a9fdnz.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
