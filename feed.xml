@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:10:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:40:03 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,45 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>PRESA D'ATTO DELLA CESSAZIONE DEL RAPPORTO DI LAVORO PER DECESSO DI UN DIPENDENTE A DECORRERE DAL 26/12/2026 (ULTIMO GIORNO DI SERVIZIO IL 25/12/2026).</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1867589</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1867589</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">30/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">14/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3719</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/ttus7sbpj47kwkwuy29378eb9ciwqoo3.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
+    <item>
+      <title>(RPS1069/26) AFFIDAMENTO INCARICO PROFESSIONALE E IMPEGNO DELLA SPESA IN FAVORE DELL'ING. ANDREA IANNOTTI PER LA ACQUISIZIONE CERTIFICAZIONI NUOVO CENTRO DI AGGREGAZIONE GIOVANILE LADISPOLI (CIG BE8A63A284 - GARA G00456)</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1867584</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1867584</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">30/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">14/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3718</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/68mjnleuvio8rb8y766hmalqqguc3fj4.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 3]]></description>
+    </item>
+    <item>
+      <title>REVOCA ORDINANZA SINDACALE N. 2 DEL 08/01/2018 AVENTE AD OGGETTO “DIVIETO DI UTILIZZO DELL’ACQUA PER USO POTABILE IN LOCALITÀ MONTERONI”.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1867544</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1867544</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">30/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">14/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3717</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">ORDINANZE</category>
+      <enclosure url="https://app.box.com/shared/static/afkulabi9bltr02cbdh4ug2r9713ykoi.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023 PER L’AFFIDAMENTO IN REGIME DI CONCESSIONE DEL SERVIZIO DI RISCOSSIONE COATTIVA DELLE SANZIONI AMMINISTRATIVE ELEVATE IN VIOLAZIONE DELLE NORME DEL CODICE DELLA STRADA E DI TUTTE LE ALTRE SANZIONI AMMINISTRATIVE IN GENERE PASSIBILI DI RISCOSSIONE DA PARTE DELLA POLIZIA LOCALE - CIG BD8EFD60CA - DETERMINA DI AGGIUDICAZIONE, EX ART. 17, COMMA 5, D.LGS. 36/23 E CONTESTUALE ESECUZIONE ANTICIPATA DELLA PRESTAZIONE EX ART. 17, COMMA 8 D.LGS. 36/23</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1867476</link>
@@ -238,45 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/pkc61x21pvj9qlrz8f05hjimu9a9fdnz.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>(RPS1037/26) AFFIDAMENTO E IMPEGNO DI SPESA PER I LAVORI DI REALIZZAZIONE DI CONTROSOFFITTO IN ACQUAPANEL COMPRESO DI SOTTOSTRUTTURA PER EVITARE L'ANNIDAMENTO E SOSTA DEI PICCIONI LUNGO LE FALDE LATERALI DX E SX PRESSO IL CINE TEATRO MASSIMO FRECCIA E IL CENTRO D'ARTE E CULTURA, ALLA DITTA CAMA COSTRUZIONI S.R.L. - CIG BE7A28D7F4 (G00451)</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865547</link>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1865547</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3698</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/pipw0gl2uxezh9sbhl5ydebxhubyump7.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>(RPS1040/26) AFFIDAMENTO E IMPEGNO DI SPESA PER I LAVORI DI MANUTENZIONE NEL COMPLESSO SCOLASTICO FUMAROLI - LADISPOLI IN FAVORE DELLA DITTA FRATELLI GIROLAMI S.R.L. - CIG BE790F9670 (G00447)</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865467</link>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1865467</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3697</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/rstlnpk8yda9wrruj8q199rzhkmwm6nx.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>(RPS973/26) LAVORI/SERVIZI/FORNITURE DI MINIMO IMPORTO (MICRO-AFFIDAMENTI AI SENSI DELL'ART. 49 C. 6 E ART. 50 C.1 LETT. A) E B) D.LGS 36/2023) PER LA MANUTENZIONE DI VARI IMMOBILI COMUNALI - AFFIDAMENTO IN FAVORE DELL'OPERATORE ECONOMICO PAGANINI E FIGLI - CIG BE4392345A (G00432)</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865464</link>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1865464</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3696</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/a8yhh96w8kd69dtfudv77lvi4wgobiij.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
