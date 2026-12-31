@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:39:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:09:29 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>NOMINA AUSILIARIO DEL TRAFFICO – CONTESTUALE REVOCA DECRETO SINDACALE N. 16/2025</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1869490</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1869490</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">15/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3725</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DECRETI</category>
+      <enclosure url="https://app.box.com/shared/static/onqvb81xcwpwo227bm9xd87czhbazgo5.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 1]]></description>
+    </item>
     <item>
       <title>ASTENSIONE DAL LAVORO DI UN DIPENDENTE COMUNALE PER CONGEDO AI SENSI DELL'ARTICOLO 42 COMMA 5 DEL DECRETO LEGISLATIVO 26 MARZO 2001 N. 151 E SS.MM.II.</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1869261</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/vqw92idcwdmm8kzle9n7w619e3yl4tdh.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>RECUPERO FUNZIONALE DEL CASTELLACCIO DI MONTERONI – CUP E64D21000000005 – AFFIDAMENTO DIRETTO ED IMPEGNO DI SPESA A FAVORE DELL’IMPRESA CECCARANELLI S.R.L. PER L’ABBATTIMENTO DELLE BARRIERE ARCHITETTONICHE (FORNITURA E POSA IN OPERA PIATTAFORMA ELEVATRICE ELETTRICA) – CAP. 2676/2 – CIG BE846EBBD0</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865646</link>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1865646</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3704</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/ww002289otrff45wd3p4nrxw1edigpoj.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
