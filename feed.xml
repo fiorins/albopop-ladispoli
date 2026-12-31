@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:10:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:39:33 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>ASTENSIONE DAL LAVORO DI UN DIPENDENTE COMUNALE PER CONGEDO AI SENSI DELL'ARTICOLO 42 COMMA 5 DEL DECRETO LEGISLATIVO 26 MARZO 2001 N. 151 E SS.MM.II.</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1869261</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1869261</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">15/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3724</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">DETERMINE</category>
+      <enclosure url="https://app.box.com/shared/static/h1kzplinunz07yq4de3uluyf6vqpcz6i.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>GESTIONE DI DISTRIBUTORI AUTOMATICI DI ALIMENTI E BEVANDE PRESSO LA SEDE COMUNALE E ALCUNE STRUTTURE DECENTRATE - RINNOVO AFFIDAMENTO</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1869116</link>
@@ -265,19 +278,6 @@
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/ww002289otrff45wd3p4nrxw1edigpoj.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>AFFIDAMENTO DIRETTO MEDIANTE ODA SUL MEPA DEL SERVIZIO CLOUD DI POSTA ELETTRONICA ISTITUZIONALE E COLLABORATION “ZEXTRAS CARBONIO SAAS ACN” – TRIENNIO 2027-2029 – IMPEGNO DI SPESA</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1865595</link>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1865595</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3703</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/gz39oh7pl726awxzaf22ywm3gi2gadvs.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 15]]></description>
     </item>
   </channel>
 </rss>
