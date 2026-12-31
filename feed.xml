@@ -7,7 +7,7 @@
     <docs>http://albopop.it/comune/ladispoli/</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:09:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:09:34 +0000</lastBuildDate>
     <webMaster>davidefiorini@outlook.com (Davide Fiorini)</webMaster>
     <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
     <category domain="http://albopop.it/specs#channel-category-municipality">Ladispoli</category>
@@ -19,6 +19,19 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ladispoli</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:058116</category>
     <html:meta xmlns:html="http://www.w3.org/1999/xhtml" name="robots" content="noindex"/>
+    <item>
+      <title>LAVORI DI MANUTENZIONE STRAORDINARIA DI ALBERATURE ANNO 2027</title>
+      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1870101</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1870101</guid>
+      <category domain="http://albopop.it/specs#item-category-pubStart">31/12/2026</category>
+      <category domain="http://albopop.it/specs#item-category-pubEnd">15/01/2027</category>
+      <category domain="http://albopop.it/specs#item-category-uid">2026-3726</category>
+      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
+      <category domain="item-category-subType">ORDINANZE</category>
+      <enclosure url="https://app.box.com/shared/static/c4xpq0yhev7waozs785qg9l41ymwuohm.pdf" length="0" type="application/pdf"/>
+      <description><![CDATA[📬 Allegati totali: 2]]></description>
+    </item>
     <item>
       <title>NOMINA AUSILIARIO DEL TRAFFICO – CONTESTUALE REVOCA DECRETO SINDACALE N. 16/2025</title>
       <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1869490</link>
@@ -264,19 +277,6 @@
       <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
       <category domain="item-category-subType">DETERMINE</category>
       <enclosure url="https://app.box.com/shared/static/t1ftsokri8bkho5l392303m43atd422y.pdf" length="0" type="application/pdf"/>
-      <description><![CDATA[📬 Allegati totali: 3]]></description>
-    </item>
-    <item>
-      <title>AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. A), DEL D.LGS. N. 36/2023 E S.M.I., DEI LAVORI DI MANUTENZIONE STRAORDINARIA DELLE PAVIMENTAZIONI STRADALI DI ALCUNE VIE DEL TERRITORIO COMUNALE E REALIZZAZIONE DI N. 2 NUOVE CADITOIE STRADALI IN PIAZZA DEL MERCATO, IN FAVORE DELLA SOCIETÀ P.A. COSTRUZIONI GENERALI S.R.L. – IMPEGNO DI SPESA. CIG: BE862DFD21</title>
-      <link>https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/1866761</link>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">1866761</guid>
-      <category domain="http://albopop.it/specs#item-category-pubStart">29/12/2026</category>
-      <category domain="http://albopop.it/specs#item-category-pubEnd">13/01/2027</category>
-      <category domain="http://albopop.it/specs#item-category-uid">2026-3706</category>
-      <category domain="http://albopop.it/specs#item-category-type">ATTI AMMINISTRATIVI</category>
-      <category domain="item-category-subType">DETERMINE</category>
-      <enclosure url="https://app.box.com/shared/static/vqw92idcwdmm8kzle9n7w619e3yl4tdh.pdf" length="0" type="application/pdf"/>
       <description><![CDATA[📬 Allegati totali: 3]]></description>
     </item>
   </channel>
